@@ -5,14 +5,14 @@ We will do this using another Board (Arduino Uno).
 
 # Setup
 ## Connection ESP32 cam to Arduino UNO
-| Arduino        | ESP32-CAM    | ARDUINO | ESP32-CAM
-| ------------- |:-------------:|:-------------:|:-------------:|
-| 5V      | 5V |
-| GND     | GND      |
-| RX | U0R (RX)      |
-| TX | U0T (TX) |
-| RESET | | GND | |
-| | D0 | | GND|
+| Arduino        | ESP32-CAM    | ARDUINO | ESP32-CAM | Explanation |
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+| 5V      | 5V | | | The ESP needs power for the chip|
+| GND     | GND      | | | To create a circuit we always have to connect - (GND) to - (GND)|
+| RX | U0R (RX)      | | | Data Receive line |
+| TX | U0T (TX) |    | | | Data Transmit line|
+| RESET | | GND      | |                          |
+| | D0 | | GND| This enables Flash mode on the ESP, after flashing this can be disconnected |
 
 ![Schematics](https://technoreview85.com/wp-content/uploads/2019/08/web2-1024x608.jpg)
 
