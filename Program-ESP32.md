@@ -17,9 +17,9 @@ We will do this using another Board (Arduino Uno).
 ## Flash Settings
 Go to Tools and set these settings: <br>
 ```
-Flash Mode > QIO
-Flash Frequency > 40MHZ
+Flash Mode       > QIO
+Flash Frequency  > 40MHZ
 Partition Scheme > Huge App (3mb No OTA)
-Upload speed > 115200
-Programmer > AVR ISP
+Upload speed     > 115200
+Programmer       > AVR ISP
 ```
