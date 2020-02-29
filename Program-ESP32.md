@@ -9,8 +9,8 @@ We will do this using another Board (Arduino Uno).
 | ------------- |:-------------:|:-------------:|:-------------:|
 | 5V      | 5V |
 | GND     | GND      |
-| RX | RX      |
-| TX | TX |
+| RX | U0R (RX)      |
+| TX | U0T (TX) |
 | RESET | | GND | |
 | | D0 | | GND|
 
