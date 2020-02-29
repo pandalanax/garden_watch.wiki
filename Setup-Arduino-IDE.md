@@ -10,3 +10,7 @@ Go to preferences and add : `https://dl.espressif.com/dl/package_esp32_index.jso
 In the IDE go to `Tools -> Board XY -> Boards Manager` and search for ESP32. <br>
 
 Click on the package and install it.
+
+# Choose Board
+Go to `Tools -> Board` and select `ESP32 Wrover Module`.
+
