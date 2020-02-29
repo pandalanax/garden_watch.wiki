@@ -14,6 +14,8 @@ We will do this using another Board (Arduino Uno).
 | RESET | | GND | |
 | | D0 | | GND|
 
+![Schematics](https://technoreview85.com/wp-content/uploads/2019/08/web2-1024x608.jpg)
+
 ## Flash Settings
 Go to Tools and set these settings: <br>
 ```
