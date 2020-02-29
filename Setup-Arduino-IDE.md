@@ -1,8 +1,11 @@
 # Install Arduino IDE
-Install the IDE from here :[Software](https://www.arduino.cc/en/Main/Software)
+Install the IDE from here : [ARDUINO IDE](https://www.arduino.cc/en/Main/Software)
 
 # Add ESP32 Boards to the IDE
-Go to preferences and add : `https://dl.espressif.com/dl/package_esp32_index.json` under `Additional Boards Manager URL's` . <br>
+Go to preferences and add : <br>
+`https://dl.espressif.com/dl/package_esp32_index.json` <br>
+under <br>
+`Additional Boards Manager URL's` . <br>
 
 ![](https://cdn.shortpixel.ai/spai/w_714+q_lossy+ret_img+to_webp/https://robotzero.one/wp-content/uploads/2017/09/ide-preferences-boards-manager.jpg)
 
