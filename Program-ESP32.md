@@ -13,8 +13,13 @@ We will do this using another Board (Arduino Uno).
 | TX | TX |
 | RESET | | GND | |
 | | D0 | | GND|
-    Connect Arduino 5volt to esp 32 cam 5 volt.
-    Arduino GND to GND
-    Arduino RX to Cam board RX & TX to TX
-    Arduino reset pin to GND
-    ESP 32cam D0 to Gnd
+
+## Flash Settings
+Go to Tools and set these settings: <br>
+```
+Flash Mode > QIO
+Flash Frequency > 40MHZ
+Partition Scheme > Huge App (3mb No OTA)
+Upload speed > 115200
+Programmer > AVR ISP
+```
