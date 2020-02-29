@@ -1,4 +1,4 @@
 Welcome to the garden_watch wiki!
 
-![lol](https://imgur.com/a/x9xcKb5)
+![schema](https://i.imgur.com/2bodYzZ.png)
 
