@@ -17,6 +17,7 @@ We will do this using another Board (Arduino Uno).
 ## Flash Settings
 Go to Tools and set these settings: <br>
 ```
+Port             > Select Port where arduino is connected
 Flash Mode       > QIO
 Flash Frequency  > 40MHZ
 Partition Scheme > Huge App (3mb No OTA)
